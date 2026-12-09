@@ -265,6 +265,7 @@ This repository covers five groups of resources:
 7. [Anchored Self-Play for Code Repair](https://arxiv.org/abs/2607.03523) `[2026-ICML]`
 8. [Absolute Zero: Reinforced Self-Play Reasoning with Zero Data](https://arxiv.org/abs/2505.03335) `[2025-NeurIPS]` · [\[Code\]](https://github.com/LeapLabTHU/Absolute-Zero-Reasoner)
 9. [OPD-Evolver: Cultivating Holistic Agent Evolver via On-Policy Distillation](https://arxiv.org/abs/2606.17628) `[2026-arXiv]` · [\[Code\]](https://github.com/bingreeky/opd-evolver)
+10. [WebWorld: The Browser as a World Model for Self-Improving Web Code](https://arxiv.org/abs/2608.30530) `[2026-EMNLP]`
 
 #### 1.3.2 Environment-Reward RL
 
